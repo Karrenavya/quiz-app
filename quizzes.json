@@ -1,0 +1,84 @@
+[
+  {
+    "id": "1",
+    "title": "scince quiz",
+    "questions": [
+      {
+        "prompt": "Question: What is the capital of India?",
+        "options": [
+          "mumbai",
+          "nwe delhi",
+          "chennai",
+          "kolkata"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Which is the largest planet in our solar system?",
+        "options": [
+          "earth",
+          "mars",
+          "jupiter",
+          "venus"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "What is the chemical formula for water?",
+        "options": [
+          "co2",
+          "h2o",
+          "o2",
+          "nacl"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "What is 7 × 8?",
+        "options": [
+          "54",
+          "56",
+          "64",
+          "48"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Which planet is known as the Red Planet?",
+        "options": [
+          "mars",
+          "mercury",
+          "saturn",
+          "neptune"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "How many days are there in a week?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "python",
+    "questions": [
+      {
+        "prompt": "Which keyword is used to define a function in Python?",
+        "options": [
+          "fun",
+          "def",
+          "define",
+          "function"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+]
